@@ -6,7 +6,7 @@ const path = require('path');
 const app = express();
 app.use(cors());
 app.use(express.static(path.join(__dirname)));
-const port = 3000;
+const port = process.env.PORT || 3000;
 
 const config = {
   user: 'db_ac8f14_sreport_admin',
